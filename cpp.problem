@@ -1,0 +1,38 @@
+
+========== 30 PROBLEMS ==========
+
+BEGINNER
+01. Check Even or Odd
+02. Largest of Three Numbers
+03. Factorial of a Number
+04. Check Prime Number
+05. Fibonacci Series
+06. Reverse an Integer
+07. Palindrome String
+08. Sum and Average of an Array
+09. Count Vowels in a String
+10. Pyramid Star Pattern
+
+INTERMEDIATE
+11. Two Sum
+12. Binary Search
+13. Merge Sort
+14. Balanced Brackets
+15. Reverse a Linked List
+16. First Non-Repeating Character
+17. Maximum Subarray Sum
+18. Rotate Matrix by 90 Degrees
+19. Queue Using Two Stacks
+20. Height of a Binary Tree
+
+ADVANCED
+21. LRU Cache
+22. Dijkstra's Shortest Path
+23. Longest Increasing Subsequence
+24. 0/1 Knapsack
+25. N-Queens
+26. Merge K Sorted Linked Lists
+27. Median of a Data Stream
+28. Trie with Prefix Search
+29. Segment Tree Range Queries
+30. Producer-Consumer Problem
